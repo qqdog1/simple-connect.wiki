@@ -25,3 +25,12 @@
 1. BOU: Begin Of Unit（0xFE0xFE）長度2，以兩個0xFE表示。
 2. Length: 以Byte 為單位，紀錄OP到Payload欄位長度總和。
 3. OP Code：Operation Code，以一個Byte表示當下的訊息類型。
+4. Payload：實際傳輸內容，長度及格式依OP Code(訊息類型)而定。
+5. EOU：End Of Unit（0xEF0xEF）長度2，以兩個0xEF表示。
+
+####OP Code：Operation Code
+L:Login  
+C:Confirm  
+D:Data  
+H:HeartBeat  
+R:Reject  
