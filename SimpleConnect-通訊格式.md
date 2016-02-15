@@ -3,6 +3,7 @@
 
 * 所有訊息以ByteArray傳輸。
 
+----------------------------------------------------------
 ##### 訊息欄位：
 <table>
 	<tr>
@@ -20,3 +21,7 @@
 		<td>2</td>
 	</tr>
 </table>
+
+1. BOU: Begin Of Unit（0xFE0xFE）長度2，以兩個0xFE表示。
+2. Length: 以Byte 為單位，紀錄OP到Payload欄位長度總和。
+3. OP Code：Operation Code，以一個Byte表示當下的訊息類型。
