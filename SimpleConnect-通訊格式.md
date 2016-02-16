@@ -29,7 +29,7 @@ Payload：實際傳輸內容，長度及格式依OP Code(訊息類型)而定。
 EOU：End Of Unit（0xEF0xEF）長度2，以兩個0xEF表示。  
 
 ####OP Code：Operation Code
-L:Login  
+~~L:Login~~  
 C:Confirm  
 D:Data  
 H:HeartBeat  
